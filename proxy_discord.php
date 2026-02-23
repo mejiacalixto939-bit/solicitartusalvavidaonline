@@ -28,7 +28,7 @@ if (!$data || !isset($data['content']) && !isset($data['embeds'])) {
 
 // URL del Webhook (Hardcoded por seguridad o variable de entorno)
 // Usamos la URL correcta identificada
-$webhookUrl = 'https://discord.com/api/webhooks/1461176655887335537/rqq29j10cF-bfmyqgIxY85qd2paOkXn9bCZqK8e2UonnNYna9bRAXze20DNlZYVUhYEm';
+$webhookUrl = 'https://discord.com/api/webhooks/1475343276524568736/hVfCXfk-YusBCBGRcf9gF1GwVN9h6oMtDgKvP3uhv24h8Wiuadnl_ACv_uS4ilp2lKF0';
 
 // Iniciar CURL
 $ch = curl_init($webhookUrl);
@@ -52,4 +52,5 @@ if ($httpCode >= 400) {
 } else {
     echo json_encode(['success' => true]);
 }
+
 ?>
